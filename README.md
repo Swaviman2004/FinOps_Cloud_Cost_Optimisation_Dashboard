@@ -6,7 +6,6 @@ A Kubernetes-native FinOps platform that attributes cloud spend to namespaces an
 visualises cost trends, and (in CP2) detects spend anomalies, forecasts cost and recommends
 quantified savings. Runs on AWS (EC2 + k3s) using OpenCost, Prometheus and Grafana.
 
-> **Team:** _add names and roles here_
 
 ## Problem
 
