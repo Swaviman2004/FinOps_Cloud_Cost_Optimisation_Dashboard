@@ -1,0 +1,17 @@
+# NEVER commit credentials
+*.pem
+*.key
+.env
+*.credentials
+kubeconfig
+.aws/
+
+# Python
+venv/
+__pycache__/
+.pytest_cache/
+.coverage
+*.pyc
+
+# OS
+.DS_Store

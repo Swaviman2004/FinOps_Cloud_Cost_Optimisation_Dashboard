@@ -1,0 +1,16 @@
+# Tells Prometheus (kube-prometheus-stack) to scrape OpenCost's /metrics endpoint.
+# Note: `port` must match the Service's port *name* (http -> 9003), not the number.
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: opencost
+  namespace: opencost
+  labels:
+    release: monitoring   # must match the Helm release name of kube-prometheus-stack
+spec:
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: opencost
+  endpoints:
+  - port: http
+    interval: 30s
